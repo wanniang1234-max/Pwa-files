@@ -1,0 +1,20 @@
+{
+  "name": "Ioannis Blog",
+  "short_name": "Ioannis",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a3d91",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
